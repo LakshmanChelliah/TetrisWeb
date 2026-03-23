@@ -1,0 +1,28 @@
+:root[data-theme="papercraft"] {
+  --app-bg: #f2ecdf;
+  --panel-bg: #f7f1e4;
+  --panel-text: #3f2d1e;
+  --titlebar-start: #d8a964;
+  --titlebar-end: #c98d47;
+  --titlebar-text: #fffaf2;
+  --well-bg: #f0e5d0;
+  --well-border-light: #fff7e8;
+  --well-border-dark: #b59669;
+  --grid-line: rgba(108, 76, 43, 0.12);
+  --button-bg-start: #fbf2e2;
+  --button-bg-end: #ead9b9;
+  --button-border-light: #fff5df;
+  --button-border-dark: #b09162;
+  --overlay-bg: rgba(76, 52, 31, 0.58);
+  --overlay-text: #fff2de;
+}
+
+:root[data-theme="papercraft"] body {
+  background: linear-gradient(180deg, #f4ecdf 0%, #e8dbc4 65%, #ddc9a8 100%);
+}
+
+:root[data-theme="papercraft"] .app-window,
+:root[data-theme="papercraft"] .panel,
+:root[data-theme="papercraft"] .playfield-shell {
+  box-shadow: 2px 2px 0 rgba(95, 68, 37, 0.22), 6px 8px 18px rgba(85, 60, 28, 0.2);
+}

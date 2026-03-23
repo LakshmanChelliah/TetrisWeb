@@ -1,0 +1,37 @@
+:root[data-theme="crt"] {
+  --app-bg: #030505;
+  --panel-bg: #07110d;
+  --panel-text: #96f5a7;
+  --titlebar-start: #102616;
+  --titlebar-end: #06120a;
+  --titlebar-text: #85f89e;
+  --well-bg: #010603;
+  --well-border-light: #1f6d3a;
+  --well-border-dark: #04170d;
+  --grid-line: rgba(123, 255, 176, 0.09);
+  --button-bg-start: #0b2a18;
+  --button-bg-end: #071a11;
+  --button-border-light: #2f8b4f;
+  --button-border-dark: #0b3a1f;
+  --overlay-bg: rgba(0, 10, 5, 0.75);
+  --overlay-text: #a2ffb5;
+}
+
+:root[data-theme="crt"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(120, 255, 170, 0.05) 0,
+    rgba(120, 255, 170, 0.05) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: screen;
+}
+
+:root[data-theme="crt"] .app-window {
+  box-shadow: 0 0 24px rgba(85, 255, 140, 0.16), 0 16px 48px rgba(0, 0, 0, 0.6);
+}

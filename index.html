@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="winxp">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris XP</title>
+  </head>
+  <body>
+    <div class="app-window">
+      <header class="titlebar">
+        <span class="titlebar__text">Tetris XP</span>
+        <span class="titlebar__badge" id="modeBadge">Endless</span>
+      </header>
+
+      <main class="layout">
+        <section class="playfield-shell">
+          <canvas id="gameCanvas" width="300" height="600" aria-label="Tetris board"></canvas>
+          <div class="overlay hidden" id="overlay"></div>
+        </section>
+
+        <aside class="sidebar">
+          <section class="panel">
+            <h2>Stats</h2>
+            <p>Score: <strong id="scoreValue">0</strong></p>
+            <p>Level: <strong id="levelValue">1</strong></p>
+            <p>Lines: <strong id="linesValue">0</strong></p>
+            <p>Theme: <strong id="themeValue">WinXP</strong></p>
+            <p>Daily Key: <strong id="dailyKeyValue">-</strong></p>
+          </section>
+
+          <section class="panel">
+            <h2>Controls</h2>
+            <p>Arrows: Move / rotate</p>
+            <p>Space: Hard drop</p>
+            <p>Shift or C: Hold</p>
+            <p>T: Next theme</p>
+            <p>M: Toggle endless/daily</p>
+          </section>
+
+          <section class="panel actions">
+            <button id="newGameBtn" type="button">New game</button>
+            <button id="modeBtn" type="button">Switch mode</button>
+            <button id="copyBtn" type="button">Copy result</button>
+          </section>
+
+          <section class="panel touch-controls">
+            <h2>Touch</h2>
+            <div class="touch-row">
+              <button data-touch="left" type="button">◀</button>
+              <button data-touch="rotate" type="button">⟳</button>
+              <button data-touch="right" type="button">▶</button>
+            </div>
+            <div class="touch-row">
+              <button data-touch="down" type="button">▼</button>
+              <button data-touch="drop" type="button">DROP</button>
+              <button data-touch="hold" type="button">HOLD</button>
+            </div>
+          </section>
+        </aside>
+
+        <aside class="sidebar">
+          <section class="panel">
+            <h2>Global Leaderboard</h2>
+            <p class="leaderboard-status" id="leaderboardStatus">Loading...</p>
+            <ol id="leaderboardList" class="leaderboard-list"></ol>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
